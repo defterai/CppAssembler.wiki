@@ -1,3 +1,6 @@
+Replaceable types can be used to change already written instruction operands (registers, immediate values).
+Forward jump can't be implemented without this feature, because in first assembly generation pass offset to jump point is unknown.  
+
 ```c++
 namespace CppAsm
 {
