@@ -1,3 +1,4 @@
+```c++
 namespace CppAsm::X86
 {
 	enum JmpSize {
@@ -5,3 +6,4 @@ namespace CppAsm::X86
 		LONG
 	};
 }
+```
