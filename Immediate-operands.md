@@ -2,7 +2,11 @@
 namespace CppAsm
 {
 	template<class T>
-	class Imm { /* implementation */ };
+	class Imm {
+		explicit constexpr Imm(T val);
+		constexpr operator T() const;
+		typedef T type;
+	};
 
 	typedef Imm<int8_t> S8;
 	typedef Imm<int16_t> S16;
