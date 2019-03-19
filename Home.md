@@ -5,7 +5,7 @@ Welcome to the CppAssembler wiki!
 ### Tasks
 
 - [ ] Support all x86 instructions
-- [ ] Support common x64 instruction  
+- [ ] Support common x64 instructions 
 - [ ] Support MMX instructions
 - [ ] Support SSE instructions
 - [ ] Support AVX instructions
