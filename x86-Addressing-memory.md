@@ -63,7 +63,7 @@ namespace CppAsm::X86
 		ReplaceableMem32<BASE_INDEX> write(Os::CodeBlock& block, uint8_t reg) const;
 	};
 
-template<>
+	template<>
 	class Mem32<BASE_INDEX_OFFSET> final : public /* implementation details */ {
 	public:
 		constexpr Mem32(Reg32 baseReg, Reg32 indexReg, int32_t offset);
