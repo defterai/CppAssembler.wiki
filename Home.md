@@ -4,6 +4,7 @@ Welcome to the CppAssembler wiki!
 
 ### General constants and types:
 
+*  [[Common types|Common-types]]
 *  [[Immediate operands|Immediate-operands]]
 *  [[Replaceable types|Replaceable-types]]
 
