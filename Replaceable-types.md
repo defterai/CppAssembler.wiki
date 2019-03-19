@@ -1,4 +1,4 @@
-**Replaceable types** can be used to change already written instruction operands (registers, immediate values, offsets).
+**Replaceable types** - change already written instruction operands (registers, immediate values, offsets).
 Forward jump can't be implemented without this feature, because in first assembly generation pass offset to jump point is unknown. 
 
 To simplify logic replaceable types in most cases can't change instruction type, addressing mode or allocated space for write parameter value. High level code should be responsible for allocate enough space on first pass to replace value to desired value when it will be known.
