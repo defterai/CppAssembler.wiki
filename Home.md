@@ -9,7 +9,7 @@ Welcome to the CppAssembler wiki!
 *  [[Immediate operands|Immediate-operands]] 
 *  [[Addressing memory|x86-Addressing-memory]]
 *  [[Size modifier|x86-Size-modifiers]]
-*  [[Jump types|x86-hump_types]]
+*  [[Jump types|x86-jump_types]]
 
 
 
