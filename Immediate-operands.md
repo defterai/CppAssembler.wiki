@@ -1,3 +1,5 @@
+**Immediate operands** - types used to specify the size of immediate operands of instructions
+
 ```c++
 namespace CppAsm
 {
