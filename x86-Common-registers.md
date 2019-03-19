@@ -1,5 +1,6 @@
 ```c++
-namespace CppAsm::X86 {
+namespace CppAsm::X86
+{
 
 enum Reg8 : uint8_t {
 	AL = 0b000,
