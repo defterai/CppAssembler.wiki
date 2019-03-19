@@ -10,6 +10,7 @@ Welcome to the CppAssembler wiki!
 *  [[Addressing memory|x86-Addressing-memory]]
 *  [[Size modifier|x86-Size-modifiers]]
 *  [[Jump types|x86-Jump-types]]
+*  [[Replaceable types|Replacable-types]]
 
 
 
