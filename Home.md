@@ -1,5 +1,3 @@
-Welcome to the CppAssembler wiki!
-
 **CppAssembler** - C++11 library to generate assembly code in run-time without significant overhead in compile time
 
 ### Tasks
