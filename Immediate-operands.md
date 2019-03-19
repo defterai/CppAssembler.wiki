@@ -1,6 +1,9 @@
 ```c++
 namespace CppAsm
 {
+	template<class T>
+	class Imm;
+
 	typedef Imm<int8_t> S8;
 	typedef Imm<int16_t> S16;
 	typedef Imm<int32_t> S32;
