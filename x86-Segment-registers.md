@@ -1,5 +1,6 @@
 ```c++
-namespace CppAsm::X86 {
+namespace CppAsm::X86
+{
 
 enum RegSeg : uint8_t {
 	ES = 0x26,
