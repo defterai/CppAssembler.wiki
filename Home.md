@@ -1,4 +1,4 @@
-**CppAssembler** - C++11 library to generate assembly code in run-time without significant overhead in compile time
+**CppAssembler** - C++11 library to generate assembly code in compile time without significant overhead in run-time
 
 ### Tasks
 
