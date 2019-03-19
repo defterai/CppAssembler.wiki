@@ -2,11 +2,11 @@ Welcome to the CppAssembler wiki!
 
 ### General x86 constants and types:
 
-*  [[Common registers|x86_common_registers]]
-*  [[Segment registers|x86_segment_registers]]
-*  [[Immediate operands|immediate_operands]] 
-*  [[Addressing memory|x86_addressing_memory]]
-*  [[Size modifier|x86_size_modifier]]
+*  [[Common registers|x86-Common-registers]]
+*  [[Segment registers|x86-Segment-registers]]
+*  [[Immediate operands|Immediate-operands]] 
+*  [[Addressing memory|x86-Addressing-memory]]
+*  [[Size modifier|x86-Size-modifiers]]
 
 
 
