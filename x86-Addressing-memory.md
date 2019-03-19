@@ -16,5 +16,8 @@ namespace CppAsm::X86
 		BASE_INDEX,		// segment:[base_reg+scale*index_reg]
 		BASE_INDEX_OFFSET	// segment:[register+index_reg*multiplier+offset]
 	};
+
+	template<AddressMode MODE = OFFSET>
+	class Mem32;
 }
 ```
