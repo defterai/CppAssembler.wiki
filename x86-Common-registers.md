@@ -1,3 +1,5 @@
+**Common registers** - _8_, _16_, _32_-bit general purpose registers that can be used as parameters in most assembly instructions.
+
 ```c++
 namespace CppAsm::X86
 {
