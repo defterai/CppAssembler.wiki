@@ -1,3 +1,4 @@
+    namespace CppAsm::X86 {
 
 	enum Reg8 : uint8_t {
 		AL = 0b000,
@@ -31,3 +32,4 @@
 		ESI = 0b110,
 		EDI = 0b111
 	};
+    }
