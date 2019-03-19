@@ -2,7 +2,7 @@
 namespace CppAsm
 {
 	template<class T>
-	class Imm;
+	class Imm { /* implementation */ };
 
 	typedef Imm<int8_t> S8;
 	typedef Imm<int16_t> S16;
