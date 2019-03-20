@@ -7,7 +7,7 @@
 - [ ] Support MMX instructions
 - [ ] Support SSE instructions
 - [ ] Support AVX instructions
-- [ ] Build by other compilations and run on Linux
+- [ ] Build by other compilators and run on Linux
 - [ ] Automatic tests to verify assembly code generation
 
 # Common
