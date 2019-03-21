@@ -20,6 +20,7 @@
 
 ### Writing guides:
 
+* [[Using code blocks|Using-code-blocks]]
 * [[Construct custom archetypes|Construct-custom-archetypes]]
 
 # x86 Code generation (32-bit)
