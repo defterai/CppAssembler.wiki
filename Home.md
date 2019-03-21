@@ -18,6 +18,10 @@
 *  [[Immediate operands|Immediate-operands]]
 *  [[Replaceable types|Replaceable-types]]
 
+### Writing guides:
+
+* [[Construct custom archetypes|Construct-custom-archetypes]]
+
 # x86 Code generation (32-bit)
 
 ### General constants and types:
