@@ -20,6 +20,7 @@
 
 ### Writing guides:
 
+* [[Instruction generate syntax|Instruction-generate-syntax]]
 * [[Using code blocks|Using-code-blocks]]
 * [[Construct custom archetypes|Construct-custom-archetypes]]
 
