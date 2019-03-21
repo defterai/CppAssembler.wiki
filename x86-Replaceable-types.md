@@ -92,16 +92,20 @@ namespace CppAsm
 	class FwdLabel<LONG> final : public Replaceable {
 		typedef Addr offset_type;
 		static const int offset_size = sizeof(offset_type);
-		bool bind(Os::CodeBlock& block, Addr newAddr) const;
-		bool bind(Os::CodeBlock& block) const;
+		template<class BLOCK>
+		bool bind(BLOCK& block, Addr newAddr) const;
+		template<class BLOCK>
+		bool bind(BLOCK& block) const;
 	};
 
 	template<>
 	class FwdLabel<SHORT> final : public Replaceable {
 		typedef int8_t offset_type;
 		static const int offset_size = sizeof(offset_type);
-		bool bind(Os::CodeBlock& block, Addr newAddr) const;
-		bool bind(Os::CodeBlock& block) const;
+		template<class BLOCK>
+		bool bind(BLOCK& block, Addr newAddr) const;
+		template<class BLOCK>
+		bool bind(BLOCK& block) const;
 	};
 }
 ```
