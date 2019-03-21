@@ -1,4 +1,5 @@
 By using **CustomArch** helper class you can create own archetype from standard to generate all needed instructions without specify their archetype.
+
 Custom archetypes can be combined with other and standard archetypes in the same way to simplify your code.
 
 #### Example:
