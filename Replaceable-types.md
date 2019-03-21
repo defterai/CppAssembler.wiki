@@ -13,8 +13,10 @@ namespace CppAsm
 
 	template<class T>
 	class ReplaceableValue : public Replaceable {
-		void replace(Os::CodeBlock& block, const T& value) const;
-		T read(Os::CodeBlock& block) const;
+		template<class BLOCK>
+		void replace(BLOCK& block, const T& value) const;
+		template<class BLOCK>
+		T read(BLOCK& block) const;
 	};
 
 	template<class T>
@@ -23,8 +25,10 @@ namespace CppAsm
 	template<class T, T MASK = TypeBitsMask<T>::value>
 	class ReplaceableBits : public Replaceable {
 		constexpr ReplaceableBits(Offset cbOffset, uint8_t bitOffset);
-		void replace(Os::CodeBlock& block, const T& value) const;
-		T read(Os::CodeBlock& block) const;
+		template<class BLOCK>
+		void replace(BLOCK& block, const T& value) const;
+		template<class BLOCK>
+		T read(BLOCK& block) const;
 	};
 }
 ```
