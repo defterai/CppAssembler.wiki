@@ -11,7 +11,7 @@
 * **CodeBlock** - code block where generated instruction is send (_required_)
 * **Param1**, **Param2**, ... - instruction parameters (_optional_)
 
-#### Example:
+#### Example (for x86 archetype with i686 instruction set):
 
 ```c++
 using namespace CppAsm;
