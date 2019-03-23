@@ -1,6 +1,6 @@
 **Measure block** - memory block with known size used to calculate generated assembly instruction size before write them to real memory at provided location.
 
-#### Example:
+#### Create from address and size:
 
 ```c++
 #include "asm/os.h"
@@ -8,6 +8,17 @@
 CppAsm::Os::MeasureBlock block(ptr, size);
 // write instructions in block
 CppAsm::Size generatedSize = block.getSize();
+```
+
+#### Create from other block from it current write position:
+
+```c++
+#include "asm/os.h"
+
+CppAsm::Os::CodeBlock block(ptr, size);
+CppAsm::Os::MeasureBlock measureBlock = block.subBlock<CppAsm::Os::MeasureBlock>();
+// write instructions in measure block
+CppAsm::Size generatedSize = measureBlock.getSize();
 ```
 
 #### Where:
