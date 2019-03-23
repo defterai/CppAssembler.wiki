@@ -6,6 +6,7 @@
 #include "asm/os.h"
 
 CppAsm::Os::CodeBlock block(ptr, size);
+// write instructions in block
 ```
 
 #### Where:
