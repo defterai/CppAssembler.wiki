@@ -3,11 +3,11 @@
 ### Tasks
 
 - [ ] Support all x86 instructions
-- [ ] Support common x64 instructions 
+- [ ] Support common x64 instructions
+- [ ] Build by other compiler and run on Linux
 - [ ] Support MMX instructions
 - [ ] Support SSE instructions
 - [ ] Support AVX instructions
-- [ ] Build by other compilators and run on Linux
 - [ ] Automatic tests to verify assembly code generation
 
 # Common
