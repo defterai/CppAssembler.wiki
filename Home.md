@@ -22,6 +22,8 @@
 
 * [[Instruction generate syntax|Instruction-generate-syntax]]
 * [[Using code blocks|Using-code-blocks]]
+    * [[Code block|Code-blocks]]
+    * [[Measure block|Measure-block]]
 * [[Construct custom archetypes|Construct-custom-archetypes]]
 
 # x86 Code generation (32-bit)
