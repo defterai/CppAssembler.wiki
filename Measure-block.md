@@ -24,3 +24,4 @@ CppAsm::Size generatedSize = measureBlock.getSize();
 #### Where:
 * **ptr** - is pointer to start of block memory region
 * **size** - size of block
+* **generatedSize** - measured instructions size
