@@ -22,7 +22,7 @@
 
 * [[Instruction generate syntax|Instruction-generate-syntax]]
 * [[Using code blocks|Using-code-blocks]]
-    * [[Code block|Code-blocks]]
+    * [[Code block|Code-block]]
     * [[Measure block|Measure-block]]
 * [[Construct custom archetypes|Construct-custom-archetypes]]
 
