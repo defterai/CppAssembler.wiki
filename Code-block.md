@@ -1,0 +1,1 @@
+Code block - memory block with known size used to write generated assembly instruction bytes and execute them
