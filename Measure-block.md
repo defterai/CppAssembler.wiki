@@ -6,6 +6,8 @@
 #include "asm/os.h"
 
 CppAsm::Os::MeasureBlock block(ptr, size);
+// write instructions in block
+CppAsm::Size generatedSize = block.getSize();
 ```
 
 #### Where:
