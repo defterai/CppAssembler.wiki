@@ -4,7 +4,7 @@
 
 - [x] Support all x86 instructions
 - [ ] Support common x64 instructions
-- [ ] Build by other compiler and run on Linux
+- [x] Build by other compiler and run on Linux
 - [ ] Support MMX instructions
 - [ ] Support SSE instructions
 - [ ] Support AVX instructions
