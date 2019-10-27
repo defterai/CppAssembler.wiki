@@ -3,9 +3,9 @@
 #### Create from address and size:
 
 ```c++
-#include "asm/os.h"
+#include "asm/os/host.h"
 
-CppAsm::Os::MeasureBlock block(ptr, size);
+CppAsm::Host::MeasureBlock block(ptr, size);
 // write instructions in block
 CppAsm::Size generatedSize = block.getSize();
 ```
@@ -13,10 +13,10 @@ CppAsm::Size generatedSize = block.getSize();
 #### Create from other block from it current write position:
 
 ```c++
-#include "asm/os.h"
+#include "asm/os/host.h"
 
-CppAsm::Os::CodeBlock block(ptr, size);
-CppAsm::Os::MeasureBlock measureBlock = block.subBlock<CppAsm::Os::MeasureBlock>();
+CppAsm::Host::CodeBlock block(ptr, size);
+CppAsm::Host::MeasureBlock measureBlock = block.subBlock<CppAsm::Host::MeasureBlock>();
 // write instructions in measure block
 CppAsm::Size generatedSize = measureBlock.getSize();
 ```
