@@ -3,9 +3,9 @@
 #### Example:
 
 ```c++
-#include "asm/os.h"
+#include "asm/os/host.h"
 
-CppAsm::Os::CodeBlock block(ptr, size);
+CppAsm::Host::CodeBlock block(ptr, size);
 // write instructions in block
 ```
 
